@@ -13,4 +13,4 @@ If you're not sure which development environment to use for empirical data analy
         - Of the three, Stata is the easiest programming language to learn, but has far fewer resources online to help you.
         - Python and R are similar in difficulty, and have many online resources. My subjective opinion is that Python is slightly more complicated and has slightly more online resources. R is slightly simpler but has slightly fewer online resources. The differences are small.
 
-    - You can be equally successful in this class no matter which of these programming languages you choose.
+You can be equally successful in this class no matter which development environment you use.
