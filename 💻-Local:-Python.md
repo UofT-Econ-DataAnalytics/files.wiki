@@ -1,6 +1,6 @@
 *This page will be updated throughout the semester in response to questions and feedback from students.*
 
-# Syncing files with Github from your computer
+## Syncing files between Github and your computer
 
 There are many ways to use git on your computer, and if you have a favourite way to use a git repository, stick with that.
 
