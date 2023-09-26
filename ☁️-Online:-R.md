@@ -11,7 +11,7 @@ It's fine if your repository contains an `.Rmd` file in addition to the `submiss
 
 ## Github Codespaces is buggy in your browser?
 
-Microsoft [is aware](https://docs.github.com/en/codespaces/troubleshooting/troubleshooting-github-codespaces-clients?tool=vscode) that Github Codespaces has issues running in Firefox and Safari. If you're having issues with Codespaces in your browser, you have two good options:
+Microsoft [is aware](https://docs.github.com/en/codespaces/troubleshooting/troubleshooting-github-codespaces-clients?tool=webui#troubleshooting-the-visual-studio-code-web-client) that Github Codespaces has issues running in Firefox and Safari. If you're having issues with Codespaces in your browser, you have two good options:
 
 - Use a browser based on Chromium (like Google Chrome, Microsoft Edge, etc.)
 
