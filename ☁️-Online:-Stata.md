@@ -3,6 +3,10 @@
 
 # 🛠️ Troubleshooting
 
+## Stata Kernel issues
+
+A few students have had trouble loading the Stata kernel for a Jupyter Notebook in Codespaces. Prof. Stepner recorded a [🎦 2.5 minute video](https://www.loom.com/share/90a1524de6114f3d8c19fd30bc231ff5?sid=fc9fc5ec-37a8-4961-9438-e8e5ffbc5030) that walks through the steps to set up the Stata Kernel in Codespaces, which may involve waiting quite a few minutes for Stata to finish installing.
+
 ## Github Codespaces is buggy in your browser?
 
 Microsoft [is aware](https://docs.github.com/en/codespaces/troubleshooting/troubleshooting-github-codespaces-clients?tool=webui#troubleshooting-the-visual-studio-code-web-client) that Github Codespaces has issues running in Firefox and Safari. If you're having issues with Codespaces in your browser, you have two good options:
