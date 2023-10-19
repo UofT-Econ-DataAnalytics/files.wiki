@@ -20,5 +20,4 @@ The installation of some R packages may return a build error when you try to sub
 2. List the packages that you need to run your code successfully
 3. Commit and push the changes you've made to `r-requirements.txt`
 
-When the Codespace starts, the packages will be installed automatically. 
 Note: You may need to comment out/delete the "install.packages()" in your script. 
