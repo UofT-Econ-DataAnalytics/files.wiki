@@ -24,8 +24,6 @@ Microsoft [is aware](https://docs.github.com/en/codespaces/troubleshooting/troub
 
 ## Installing additional packages
 
-The installation of some R packages may return a build error when you try to submit your code. To fix this issue, 
-
 1. Open `r-requirements.txt` in your repository
 2. List the packages that you need to run your code successfully
 3. Commit and push the changes you've made to `r-requirements.txt`
