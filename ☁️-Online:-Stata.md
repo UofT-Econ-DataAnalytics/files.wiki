@@ -3,7 +3,7 @@
 
 # 🛠️ Troubleshooting
 
-## Stata Kernel issues
+## Stata Kernel for Jupyter Notebook in Codespaces
 
 A few students have had trouble loading the Stata kernel for a Jupyter Notebook in Codespaces. Prof. Stepner recorded a [🎦 2.5 minute video](https://www.loom.com/share/90a1524de6114f3d8c19fd30bc231ff5?sid=fc9fc5ec-37a8-4961-9438-e8e5ffbc5030) that walks through the steps to set up the Stata Kernel in Codespaces, which may involve waiting quite a few minutes for Stata to finish installing.
 
