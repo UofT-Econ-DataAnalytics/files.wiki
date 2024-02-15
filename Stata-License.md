@@ -6,6 +6,6 @@
 
     ![](https://github.com/ECO481-Stepner/files/wiki/img/gha-stata-license.jpg)
 
-3. Enter your license details, full name and institution (likely University of Toronto). Then click the green `Run workflow` button:
+3. Enter your license details, full name and institution. Then click the green `Run workflow` button:
 
     ![](https://github.com/ECO481-Stepner/files/wiki/img/gha-stata-license-details.jpg)
