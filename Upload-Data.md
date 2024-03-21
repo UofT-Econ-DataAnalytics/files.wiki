@@ -2,7 +2,7 @@
 
     ![](https://github.com/ECO481-Stepner/files/wiki/img/header-actions.jpg)
 
-2. Then click `upload_data` in the left panel. Click the button `Run workflow` on the right side of the page, in the blue bar. Then click the green `Run workflow` button:
+2. Click `upload_data` in the left panel. Then click the button `Run workflow` on the right side of the page, in the blue bar. Then click the green `Run workflow` button:
 
     ![](https://github.com/ECO481-Stepner/files/wiki/img/gha-upload-data_1.jpg)
 
