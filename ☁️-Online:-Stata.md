@@ -3,6 +3,28 @@
 
 # 🛠️ Troubleshooting
 
+## Codespace is "currently running in recovery mode"
+
+You might see this error when you launch your Codespace:
+
+![](https://github.com/ECO481-Stepner/files/wiki/img/error-recovery-mode.jpg)
+
+You can follow these three steps to solve the problem:
+
+1. Click the `Codespaces` button in the bottom left corner of your Codespaces window:
+
+    ![](https://github.com/ECO481-Stepner/files/wiki/img/codespaces-rebuild-1.jpg)
+
+2. Click `Rebuild Container` in the menu that pops up at the top of your Codespaces window:
+
+    ![](https://github.com/ECO481-Stepner/files/wiki/img/codespaces-rebuild-2.jpg)
+
+3. Click the green `Rebuild` button:
+
+    ![](https://github.com/ECO481-Stepner/files/wiki/img/codespaces-rebuild-3.jpg)
+
+🔁 If you're still in recovery mode **after your Codespace rebuilds**, go back to Step 2 and click `View Creation Log` instead of `Rebuild Container`. Open an issue in the course support repository (or open an existing issue if other students are already posting about problems with recovery mode), and paste the creation log into your post. It will be helpful if you include the characters ``` on the line above and the line below your pasted creation log.
+
 ## Github Codespaces is buggy in your browser?
 
 Microsoft [is aware](https://docs.github.com/en/codespaces/troubleshooting/troubleshooting-github-codespaces-clients?tool=webui#troubleshooting-the-visual-studio-code-web-client) that Github Codespaces has issues running in Firefox and Safari. If you're having issues with Codespaces in your browser, you have two good options:
