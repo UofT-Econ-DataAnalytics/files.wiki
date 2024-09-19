@@ -14,7 +14,7 @@
     - ❌ If your code has an error, you'll see a red x.
     - ✅ If your code runs to completion and all your numerical answers are correct, you'll see a green check.
 
-4. Whenever there is an ❌ or a ✅, you can see detailed feedback by clicking the `Details` link at the end of the `Run submission` row:
+4. Whenever there is an ❌ or a ✅, you can see detailed feedback by clicking on the ❌ or ✅, then clicking the the `Details` link at the end of the `Run submission` row:
 
     ![](https://github.com/ECO481-Stepner/files/wiki/img/codespaces-commit-4.jpg)
 
@@ -22,4 +22,4 @@
 
     ![](https://github.com/ECO481-Stepner/files/wiki/img/codespaces-commit-5.jpg)
 
-    - The summary will tell you whether your code ran successfully or crashed. And if your code ran successfully, the summary will tell you whether you saved the correct file, whether you answered each question, and whether your answers are correct.
+The summary will tell you whether your code ran successfully or crashed. And if your code ran successfully, the summary will tell you whether you saved the correct file, whether you answered each question, and whether your answers are correct.
