@@ -1,6 +1,4 @@
-1. In the README of your repository, click the black [![Open in GitHub Codespaces](https://img.shields.io/badge/-Open%20in%20GitHub%20Codespaces-25292E?logo=github&labelColor=30363C)](https://github.com/UofT-Econ-DataAnalytics/files/wiki/Launch-Codespace:-Stata) button:
-
-    ![](https://github.com/ECO481-Stepner/files/wiki/img/codespaces-open.jpg)
+1. In the README of your repository, click the black [![Open in GitHub Codespaces](https://img.shields.io/badge/-Open%20in%20GitHub%20Codespaces-25292E?logo=github&labelColor=30363C)](https://github.com/UofT-Econ-DataAnalytics/files/wiki/Launch-Codespace:-Stata) button.
 
 2. The first time you launch Codespaces, you'll need to wait 3 to 5 minutes for it to load. The next times it will load **much** faster. Once it's loaded, you will see:
 
