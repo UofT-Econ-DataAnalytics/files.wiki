@@ -22,4 +22,4 @@
 
     ![](https://github.com/ECO481-Stepner/files/wiki/img/codespaces-commit-5.jpg)
 
-The summary will tell you whether your code ran successfully or crashed. And if your code ran successfully, the summary will tell you whether you saved the correct file, whether you answered each question, and whether your answers are correct.
+The summary will tell you whether your code ran successfully or crashed. And if your code ran successfully, the summary will tell you whether you saved the correct file, whether you answered each question, and whether each answer is correct.
