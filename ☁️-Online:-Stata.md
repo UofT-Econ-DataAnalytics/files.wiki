@@ -3,6 +3,21 @@
 
 # 🛠️ Troubleshooting
 
+## Can't see the Terminal or Ports panels
+
+When you first launch your Codespace, the Terminal will be visible as the bottom panel on the page. But if you close the Terminal, it's not obvious how to re-open it. There are two options:
+
+### Option 1: Keyboard Shortcut
+
+- Hold `Ctrl` and hit `` ` `` to reopen your terminal.
+
+### Option 2: Using the menus
+
+1. Click the three horizontal lines in the top left corner (i.e. the "hamburger menu")
+2. Then go to `Terminal` > `New Terminal`
+
+    ![](https://github.com/ECO481-Stepner/files/wiki/img/codespaces-new-terminal.jpg)
+
 ## Codespace is "currently running in recovery mode"
 
 You might see this error when you launch your Codespace:
