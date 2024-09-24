@@ -2,7 +2,41 @@
 
 # 🛠️ Troubleshooting
 
+## Rebuilding your Codespace
+
+If your Codespace does not seem like it is functioning properly (for example, it is "running in recovery mode" or the software is not correctly installed), you can try rebuilding your codespace.
+
+
+1. Click the `Codespaces` button in the bottom left corner of your Codespaces window:
+
+    ![](https://github.com/ECO481-Stepner/files/wiki/img/codespaces-rebuild-1.jpg)
+
+2. Click `Rebuild Container` in the menu that pops up at the top of your Codespaces window:
+
+    ![](https://github.com/ECO481-Stepner/files/wiki/img/codespaces-rebuild-2.jpg)
+
+3. Click the green `Rebuild` button:
+
+    ![](https://github.com/ECO481-Stepner/files/wiki/img/codespaces-rebuild-3.jpg)
+
+🔁 If you're still having problems **after your Codespace rebuilds**, open an issue in the course support repository (or comment on an existing issue if other students are already posting about the same problem). If there is an error message, please paste it into your issue. It will be helpful if you include the characters ``` on the line above and the line below your pasted error message.
+
+
+## Github Codespaces is buggy in your browser?
+
+Microsoft [is aware](https://docs.github.com/en/codespaces/troubleshooting/troubleshooting-github-codespaces-clients?tool=webui#troubleshooting-the-visual-studio-code-web-client) that Github Codespaces has issues running in Firefox and Safari. If you're having issues with Codespaces in your browser, you have two good options:
+
+- Use a browser based on Chromium (like Google Chrome, Microsoft Edge, etc.)
+
+- Access Codespaces using the Visual Studio Code application on your desktop.
+
+    1. [Install Visual Studio Code](https://code.visualstudio.com/)
+    2. Open VS Code and [install the Github Codespaces extension](https://marketplace.visualstudio.com/items?itemName=GitHub.codespaces)
+    3. Follow [these instructions](https://docs.github.com/en/codespaces/developing-in-codespaces/using-github-codespaces-in-visual-studio-code) to connect to a Github Codespace from VS Code on your desktop.
+
 ## The code to automatically validate your results failed with an error
+
+If you're working on an assignment where your work is automatically validated, you might encounter this error:
 
 ![](https://github.com/ECO481-Stepner/files/wiki/img/results-validation-error.png)
 
@@ -16,15 +50,3 @@ This could happen for various reasons, but the most common one for students usin
 ```
 
 If you're seeing items like that in your YAML file, you can use the `float()` function to convert your number into Python's native `float` data type before outputting it to YAML. [This conversation with ChatGPT](https://chat.openai.com/share/9543cc26-7c67-41d3-916d-7cd3ee8f5e45) includes a more detailed explanation with examples.
-
-## Github Codespaces is buggy in your browser?
-
-Microsoft [is aware](https://docs.github.com/en/codespaces/troubleshooting/troubleshooting-github-codespaces-clients?tool=webui#troubleshooting-the-visual-studio-code-web-client) that Github Codespaces has issues running in Firefox and Safari. If you're having issues with Codespaces in your browser, you have two good options:
-
-- Use a browser based on Chromium (like Google Chrome, Microsoft Edge, etc.)
-
-- Access Codespaces using the Visual Studio Code application on your desktop.
-
-    1. [Install Visual Studio Code](https://code.visualstudio.com/)
-    2. Open VS Code and [install the Github Codespaces extension](https://marketplace.visualstudio.com/items?itemName=GitHub.codespaces)
-    3. Follow [these instructions](https://docs.github.com/en/codespaces/developing-in-codespaces/using-github-codespaces-in-visual-studio-code) to connect to a Github Codespace from VS Code on your desktop.
