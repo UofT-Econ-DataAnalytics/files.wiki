@@ -7,11 +7,11 @@
 
 When you first launch your Codespace, the Terminal will be visible as the bottom panel on the page. But if you close the Terminal, it's not obvious how to re-open it. There are two options:
 
-### Option 1: Keyboard Shortcut
+**Option 1: Keyboard Shortcut**
 
 - Hold `Ctrl` and hit `` ` `` to reopen your terminal.
 
-### Option 2: Using the menus
+**Option 2: Using the menus**
 
 1. Click the three horizontal lines in the top left corner (i.e. the "hamburger menu")
 2. Then go to `Terminal` > `New Terminal`
