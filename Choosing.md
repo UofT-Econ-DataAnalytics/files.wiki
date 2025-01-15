@@ -1,6 +1,6 @@
 If you're not sure which development environment to use for empirical data analysis in this class:
 
-- ***I'd recommend working online in Github Codespaces***.
+- ***I'd strongly recommend working online in Github Codespaces***.
 
     - Every computer is a little bit different, but every Github Codespace is identical. Working online ensures that you have an identical software setup as all of your classmates working online. Which will make it easier to help each other, and for the professor and TA to help you.
 
