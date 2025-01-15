@@ -10,7 +10,7 @@ If you're not sure which development environment to use for empirical data analy
 
     - You can prepare and submit your code as a Jupyter notebook or as a script. The only difference is the interface in which you will program and see your results.
 
-    - ***If you're already most familiar with programming in Spyder, RStudio, or the Stata application***, then I'd recommend you work with the web-based version of that application available in Github Codespaces. It will look identical to running the program on your own computer, but it appears in a browser tab.
+    - ***If you're already most familiar with programming in Spyder, RStudio, or the Stata application***, then I'd recommend you write your code as a plain text script while working with the web-based version of that application available in Github Codespaces. It will look identical to running the program on your own computer, but it appears in a browser tab.
 
     - ***If you're most familiar with Jupyter Notebooks or aren't familiar with any of these options***, then I'd recommend using a Jupyter Notebook. They are easy to use in the Github Codespaces web interface and they make it easy to run code in the same place that you take notes about the results.
 
