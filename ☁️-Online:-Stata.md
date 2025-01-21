@@ -1,5 +1,13 @@
 *This page will be updated throughout the semester in response to questions and feedback from students.*
 
+## 📦 Installing additional packages / Stata commands
+
+1. Open `packages-stata.txt` in your repository
+2. List the packages that you need to run your code successfully, with each package on a separate line.
+3. Commit and push the changes you've made to `packages-stata.txt`
+
+When the Codespace starts, the packages in `packages-stata.txt` will be installed automatically. 
+There's no need to use `ssc install` in your script!
 
 # 🛠️ Troubleshooting
 
