@@ -1,5 +1,15 @@
 *This page will be updated throughout the semester in response to questions and feedback from students.*
 
+## 📦 Installing additional packages
+
+1. Open `packages-python.txt` in your repository
+2. List the packages that you need to run your code successfully, with each package on a separate line.
+3. Commit and push the changes you've made to `packages-python.txt`
+
+When the Codespace starts, the packages in `packages-python.txt` will be installed automatically.
+
+You **should not** install additional packages using `pip install` in the terminal, because these packages are only installed temporarily. Manually installed packages will not be reinstalled the next time your Codespace starts, and they will not be installed when your code runs in Github Actions.
+
 # 🛠️ Troubleshooting
 
 ## Rebuilding your Codespace
@@ -9,15 +19,15 @@ If your Codespace does not seem like it is functioning properly (for example, it
 
 1. Click the `Codespaces` button in the bottom left corner of your Codespaces window:
 
-    ![](https://github.com/ECO481-Stepner/files/wiki/img/codespaces-rebuild-1.jpg)
+    ![](https://github.com/UofT-Econ-DataAnalytics/files/wiki/img/codespaces-rebuild-1.jpg)
 
 2. Click `Rebuild Container` in the menu that pops up at the top of your Codespaces window:
 
-    ![](https://github.com/ECO481-Stepner/files/wiki/img/codespaces-rebuild-2.jpg)
+    ![](https://github.com/UofT-Econ-DataAnalytics/files/wiki/img/codespaces-rebuild-2.jpg)
 
 3. Click the green `Rebuild` button:
 
-    ![](https://github.com/ECO481-Stepner/files/wiki/img/codespaces-rebuild-3.jpg)
+    ![](https://github.com/UofT-Econ-DataAnalytics/files/wiki/img/codespaces-rebuild-3.jpg)
 
 🔁 If you're still having problems **after your Codespace rebuilds**, open an issue in the course support repository (or comment on an existing issue if other students are already posting about the same problem). If there is an error message, please paste it into your issue. It will be helpful if you include the characters ``` on the line above and the line below your pasted error message.
 
@@ -38,7 +48,7 @@ Microsoft [is aware](https://docs.github.com/en/codespaces/troubleshooting/troub
 
 If you're working on an assignment where your work is automatically validated, you might encounter this error:
 
-![](https://github.com/ECO481-Stepner/files/wiki/img/results-validation-error.png)
+![](https://github.com/UofT-Econ-DataAnalytics/files/wiki/img/results-validation-error.png)
 
 This could happen for various reasons, but the most common one for students using Python is an issue with data types. If you look at the YAML file in results, does it look like a tidy list of numbers similar to the example given in the README? Or does it contain messy information like:
 
