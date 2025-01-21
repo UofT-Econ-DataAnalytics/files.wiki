@@ -1,15 +1,34 @@
 *This page will be updated throughout the semester in response to questions and feedback from students.*
 
-## Installing additional packages
+## 📦 Installing additional packages
 
-1. Open `r-requirements.txt` in your repository
-2. List the packages that you need to run your code successfully
-3. Commit and push the changes you've made to `r-requirements.txt`
+1. Open `packages-r.txt` in your repository
+2. List the packages that you need to run your code successfully, with each package on a separate line.
+3. Commit and push the changes you've made to `packages-r.txt`
 
-When the Codespace starts, the packages will be installed automatically. 
+When the Codespace starts, the packages in `packages-r.txt` will be installed automatically. 
 There's no need to use `install.packages()` in your script!
 
 # 🛠️ Troubleshooting
+
+## Rebuilding your Codespace
+
+If your Codespace does not seem like it is functioning properly (for example, it is "running in recovery mode" or the software is not correctly installed), you can try rebuilding your codespace.
+
+
+1. Click the `Codespaces` button in the bottom left corner of your Codespaces window:
+
+    ![](https://github.com/UofT-Econ-DataAnalytics/files/wiki/img/codespaces-rebuild-1.jpg)
+
+2. Click `Rebuild Container` in the menu that pops up at the top of your Codespaces window:
+
+    ![](https://github.com/UofT-Econ-DataAnalytics/files/wiki/img/codespaces-rebuild-2.jpg)
+
+3. Click the green `Rebuild` button:
+
+    ![](https://github.com/UofT-Econ-DataAnalytics/files/wiki/img/codespaces-rebuild-3.jpg)
+
+🔁 If you're still having problems **after your Codespace rebuilds**, open an issue in the course support repository (or comment on an existing issue if other students are already posting about the same problem). If there is an error message, please paste it into your issue. It will be helpful if you include the characters ``` on the line above and the line below your pasted error message.
 
 ## Github Codespaces is buggy in your browser?
 
