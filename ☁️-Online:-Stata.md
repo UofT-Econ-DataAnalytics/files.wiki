@@ -26,27 +26,24 @@ When you first launch your Codespace, the Terminal will be visible as the bottom
 
     ![](https://github.com/ECO481-Stepner/files/wiki/img/codespaces-new-terminal.jpg)
 
-## Codespace is "currently running in recovery mode"
+## Rebuilding your Codespace
 
-You might see this error when you launch your Codespace:
+If your Codespace does not seem like it is functioning properly (for example, it is "running in recovery mode" or the software is not correctly installed), you can try rebuilding your codespace.
 
-![](https://github.com/ECO481-Stepner/files/wiki/img/error-recovery-mode.jpg)
-
-You can follow these three steps to solve the problem:
 
 1. Click the `Codespaces` button in the bottom left corner of your Codespaces window:
 
-    ![](https://github.com/ECO481-Stepner/files/wiki/img/codespaces-rebuild-1.jpg)
+    ![](https://github.com/UofT-Econ-DataAnalytics/files/wiki/img/codespaces-rebuild-1.jpg)
 
 2. Click `Rebuild Container` in the menu that pops up at the top of your Codespaces window:
 
-    ![](https://github.com/ECO481-Stepner/files/wiki/img/codespaces-rebuild-2.jpg)
+    ![](https://github.com/UofT-Econ-DataAnalytics/files/wiki/img/codespaces-rebuild-2.jpg)
 
 3. Click the green `Rebuild` button:
 
-    ![](https://github.com/ECO481-Stepner/files/wiki/img/codespaces-rebuild-3.jpg)
+    ![](https://github.com/UofT-Econ-DataAnalytics/files/wiki/img/codespaces-rebuild-3.jpg)
 
-🔁 If you're still in recovery mode **after your Codespace rebuilds**, go back to Step 2 and click `View Creation Log` instead of `Rebuild Container`. Open an issue in the course support repository (or open an existing issue if other students are already posting about problems with recovery mode), and paste the creation log into your post. It will be helpful if you include the characters ``` on the line above and the line below your pasted creation log.
+🔁 If you're still having problems **after your Codespace rebuilds**, open an issue in the course support repository (or comment on an existing issue if other students are already posting about the same problem). If there is an error message, please paste it into your issue. It will be helpful if you include the characters ``` on the line above and the line below your pasted error message.
 
 ## Github Codespaces is buggy in your browser?
 
