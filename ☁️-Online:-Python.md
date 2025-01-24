@@ -74,4 +74,4 @@ This could happen for various reasons, but the most common one for students usin
   OHGLXKRKVEA=
 ```
 
-If you're seeing items like that in your YAML file, you can use the `float()` function to convert your number into Python's native `float` data type before outputting it to YAML. [This conversation with ChatGPT](https://chat.openai.com/share/9543cc26-7c67-41d3-916d-7cd3ee8f5e45) includes a more detailed explanation with examples. And the example Python code in your repository has working code which outputs numbers instead of Python objects to the YAML file.
+If you're seeing items like that in your YAML file, you can use the `float()` function to convert your number into Python's native `float` data type before outputting it to YAML. The example Python code in your repository has working code which outputs numbers instead of Python objects to the YAML file.
