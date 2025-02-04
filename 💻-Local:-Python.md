@@ -10,7 +10,7 @@ In general, I recommend using [Github Desktop](https://desktop.github.com/) to s
 
 ## The code to automatically validate your results failed with an error
 
-![](https://github.com/ECO481-Stepner/files/wiki/img/results-validation-error.png)
+![](https://github.com/UofT-Econ-DataAnalytics/files/wiki/img/results-validation-error.png)
 
 This could happen for various reasons, but the most common one for students using Python is an issue with data types. If you look at the YAML file in results, does it look like a tidy list of numbers similar to the example given in the README? Or does it contain messy information like:
 

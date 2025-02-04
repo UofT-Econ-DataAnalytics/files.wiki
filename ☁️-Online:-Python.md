@@ -25,7 +25,7 @@ When you first launch your Codespace, the Terminal will be visible as the bottom
 1. Click the three horizontal lines in the top left corner (i.e. the "hamburger menu")
 2. Then go to `Terminal` > `New Terminal`
 
-    ![](https://github.com/ECO481-Stepner/files/wiki/img/codespaces-new-terminal.jpg)
+    ![](https://github.com/UofT-Econ-DataAnalytics/files/wiki/img/codespaces-new-terminal.jpg)
 
 ## Rebuilding your Codespace
 
