@@ -11,6 +11,22 @@ There's no need to use `ssc install` in your script!
 
 # 🛠️ Troubleshooting
 
+## "No room to add more variables"
+
+If you're trying to open a dataset with MANY variables/columns, you might encounter the following error:
+
+```
+no room to add more variables
+    Up to 2,048 variables are allowed with this version of Stata.  Versions are available
+    that allow up to 120,000 variables.
+r(900);
+```
+
+Fortunately, unless you need to use more than 2,048 variables in your data analysis, you can work around this issue.
+
+1. Run `describe using <path_to_dta>` ([documentation](https://www.stata.com/manuals/ddescribe.pdf)) to get a list of the variables in the dataset.
+2. Run `use var1 var2 var3 using <path_to_dta>` ([documentation](https://www.stata.com/manuals/duse.pdf)) to select a subset of the variables in the dataset that you want to load into memory for your data analysis.
+
 ## Can't see the Terminal or Ports panels
 
 When you first launch your Codespace, the Terminal will be visible as the bottom panel on the page. But if you close the Terminal, it's not obvious how to re-open it. There are two options:
