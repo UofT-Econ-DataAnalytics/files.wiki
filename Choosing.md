@@ -2,7 +2,7 @@ If you're not sure which development environment to use for empirical data analy
 
 - ***I'd strongly recommend working online in Github Codespaces***.
 
-    - Every computer is a little bit different, but every Github Codespace is identical. Working online ensures that you have an identical software setup as all of your classmates working online. Which will make it easier to help each other, and for the professor and TA to help you.
+    - Every computer is a little bit different, but every Github Codespace is identical. Working online ensures that your software setup is identical to all of your classmates working online. Which will make it easier to help each other, and for the professor and TA to help you.
 
     - In principle, you could instead clone the Github repository onto your computer then write and run your code locally. When you commit your work from your local computer to Github, then you've submitted a copy of your work and you will trigger it running in the cloud. This process is allowed, but you are responsible for debugging anything that works on your computer but fails to run in the cloud when you submit it.
 
