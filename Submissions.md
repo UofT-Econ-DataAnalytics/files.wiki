@@ -22,4 +22,10 @@
 
     ![](https://github.com/UofT-Econ-DataAnalytics/files/wiki/img/codespaces-commit-5.jpg)
 
-The summary will tell you whether your code ran successfully or crashed. And if your code ran successfully, the summary will tell you whether you saved the correct file, and whether you answered each question. For questions where there is only one correct answer, the summary will tell you whether the number in your results is the correct answer.
+---
+
+The summary will tell you whether your code ran successfully or crashed. And if your code ran successfully:
+
+- For assignments where you are answering specific questions, the summary will tell you whether you saved the correct file, and whether you answered each question. For questions where there is only one correct answer, the summary will tell you whether the number in your results is the correct answer. 💯
+
+- For assignments where you are doing independent research and generating results, the summary will contain a link to download a ZIP file containing the results your code generated. The contents of the ZIP file are what your graders will see. 📦
