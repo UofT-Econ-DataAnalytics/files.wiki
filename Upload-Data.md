@@ -18,6 +18,6 @@
 
     ![](https://github.com/UofT-Econ-DataAnalytics/files/wiki/img/gha-upload-data_4.png)
 
-6. You can drag and drop files onto the shaded area, or click it to open a file selection dialog to choose which files to upload. Once you select files, the [![Upload Files](https://img.shields.io/badge/Upload_Files-20883D)](https://github.com/UofT-Econ-DataAnalytics/files/wiki/Upload-Data) button will turn green and you can click it to complete the upload. Once the upload is complete, you can refresh the page if you need to upload additional files:
+6. You can drag and drop files onto the shaded area, or click it to open a file selection dialog to choose which files to upload. The [![Upload Files](https://img.shields.io/badge/Upload_Files-20883D)](https://github.com/UofT-Econ-DataAnalytics/files/wiki/Upload-Data) button will turn green and you can click it to complete the upload. Once the upload is complete, you can refresh the page if you need to upload additional files:
 
     ![](https://github.com/UofT-Econ-DataAnalytics/files/wiki/img/gha-upload-data_5.jpg)
